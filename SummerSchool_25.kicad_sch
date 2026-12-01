@@ -9362,7 +9362,7 @@
 		(uuid "6e3a09ee-5a13-45d8-8490-4688348ce2c4")
 	)
 	(junction
-		(at 231.14 24.13)
+		(at 232.41 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e5559e7-3b72-4730-b5cb-32d94846a354")
@@ -9842,16 +9842,6 @@
 			(type default)
 		)
 		(uuid "1a797ea3-006c-472a-adba-4919a86f28ea")
-	)
-	(wire
-		(pts
-			(xy 231.14 24.13) (xy 236.22 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1af66576-1c58-4bd5-b945-c76d5c0833fb")
 	)
 	(wire
 		(pts
@@ -10645,16 +10635,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 15.24) (xy 228.6 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b301ba0-bf08-409e-93aa-8cc869c86af7")
-	)
-	(wire
-		(pts
 			(xy 91.44 139.7) (xy 91.44 143.51)
 		)
 		(stroke
@@ -10955,6 +10935,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 15.24) (xy 228.6 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a81c6bf3-23ef-4723-899e-98bcdbe71613")
+	)
+	(wire
+		(pts
 			(xy 55.88 29.21) (xy 59.69 29.21)
 		)
 		(stroke
@@ -11072,6 +11062,16 @@
 			(type default)
 		)
 		(uuid "b4320c40-bf06-4b09-9833-edfd1fac039e")
+	)
+	(wire
+		(pts
+			(xy 231.14 24.13) (xy 236.22 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b550e3f5-fea2-4716-84d9-cee212f5bcb7")
 	)
 	(wire
 		(pts
@@ -11275,7 +11275,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 15.24) (xy 228.6 15.24)
+			(xy 232.41 15.24) (xy 228.6 15.24)
 		)
 		(stroke
 			(width 0)
@@ -11295,7 +11295,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 22.86) (xy 231.14 24.13)
+			(xy 232.41 22.86) (xy 232.41 24.13)
 		)
 		(stroke
 			(width 0)
@@ -14631,7 +14631,7 @@
 				)
 			)
 		)
-		(property "Value" "6p"
+		(property "Value" "15p"
 			(at 181.61 83.058 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15787,7 +15787,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "4u7"
 			(at 107.95 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17752,7 +17752,7 @@
 				)
 			)
 		)
-		(property "Value" "6p"
+		(property "Value" "15p"
 			(at 181.61 100.076 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19621,7 +19621,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "4u7"
 			(at 139.7 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21439,7 +21439,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 231.14 19.05 0)
+		(at 232.41 19.05 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21450,29 +21450,29 @@
 		(fields_autoplaced yes)
 		(uuid "e432e997-4bec-4b46-9b6b-767c0a91e601")
 		(property "Reference" "L1"
-			(at 232.41 17.7799 0)
+			(at 233.68 17.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "3u3"
-			(at 232.41 20.3199 0)
+			(at 233.68 20.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1008_2520Metric"
-			(at 231.14 19.05 0)
+		(property "Footprint" "Inductor_SMD:L_Abracon_AOTA-B201610S"
+			(at 232.41 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21483,7 +21483,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 19.05 0)
+			(at 232.41 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21494,7 +21494,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 231.14 19.05 0)
+			(at 232.41 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
