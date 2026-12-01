@@ -32833,6 +32833,19 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "rev. \n1.0"
+		(at 90.15 126.8 0)
+		(layer "F.SilkS")
+		(uuid "24692f7c-5114-46fc-8231-10d979255028")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(segment
 		(start 72.875 87.125)
 		(end 72.8 87.2)
