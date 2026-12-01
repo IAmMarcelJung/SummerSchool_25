@@ -128,14 +128,14 @@
 	)
 	(footprint "SummerSchool:SummerSchool_WireBond"
 		(layer "F.Cu")
-		(uuid "0c5de861-ab4b-4765-8856-c22dd210ccf7")
+		(uuid "13bcda5e-5287-4450-aab2-4b55782b0980")
 		(at 50 50)
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 0 4.61 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c56649f2-08b5-466f-8cb0-1e5c649fe830")
+			(uuid "61ae7281-ca7d-441c-9c78-39a9e7f35456")
 			(effects
 				(font
 					(size 1 1)
@@ -143,15 +143,14 @@
 				)
 			)
 		)
-		(property "Value" "SummerSchool_Breakout"
-			(at -0.1 -6.5 0)
+		(property "Value" "Wirebond"
+			(at 0 5.4 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(hide yes)
-			(uuid "e79e30d1-dfad-4f71-9a3b-d2c60918d727")
+			(uuid "350edcc1-2f33-4a02-b593-25af85e2c9ed")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -161,7 +160,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a595eee4-f8e7-46db-8e25-fb32b6ee9a9d")
+			(uuid "753fd17a-87b3-415a-ba87-68fe03cf8b19")
 			(effects
 				(font
 					(size 1 1)
@@ -169,12 +168,12 @@
 				)
 			)
 		)
-		(property "Description" "SummerSchool 25 breakout pinout"
+		(property "Description" "SummerSchool 25 Bonding Pads"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ccd73bd8-eab8-4aaf-9970-0fb07577cd90")
+			(uuid "cc01f0eb-d2df-4a6d-93f0-cd50a4b16f1f")
 			(effects
 				(font
 					(size 1 1)
@@ -182,9 +181,34 @@
 				)
 			)
 		)
-		(path "/fc2d503e-7d3f-483c-b101-1676ec54e102")
+		(path "/cd5354f0-6fb0-412d-b4b0-72b7df3605ca")
 		(sheetname "/")
 		(sheetfile "carrier.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "VDD" "VDDIO" "VSS")
+			)
+			(unit
+				(name "B")
+				(pins "55" "56" "49" "52" "51" "50" "64" "63" "62" "61" "57" "58" "59"
+					"60"
+				)
+			)
+			(unit
+				(name "C")
+				(pins "48" "47" "46" "45" "44" "43" "42" "41" "40" "39" "38" "37" "36"
+					"35" "34" "33" "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "11" "12" "13"
+					"14" "15" "16"
+				)
+			)
+			(unit
+				(name "D")
+				(pins "30" "31" "32" "20" "21" "29" "28" "27" "26" "17" "18" "19" "54"
+					"53" "22" "23" "24" "25"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -196,7 +220,7 @@
 			)
 			(fill yes)
 			(layer "F.Cu")
-			(uuid "2405b7dd-c226-4a82-8a9a-c77f18ec3884")
+			(uuid "7a7db30d-de44-4957-8a50-b19bd3ef2f0f")
 		)
 		(fp_rect
 			(start -3.6 -3.6)
@@ -207,7 +231,7 @@
 			)
 			(fill yes)
 			(layer "F.Cu")
-			(uuid "afacc207-997a-4d46-a4b5-2a620dcb21eb")
+			(uuid "f051e687-a51a-44ad-af66-585c26d12e32")
 		)
 		(fp_rect
 			(start 3.4 3.4)
@@ -218,7 +242,7 @@
 			)
 			(fill yes)
 			(layer "F.Cu")
-			(uuid "02e50661-7e48-4aa6-af54-786aa12bf6e2")
+			(uuid "c12e9e6e-8e51-4039-8d75-d69fff785e6a")
 		)
 		(fp_rect
 			(start 3.6 3.6)
@@ -229,7 +253,7 @@
 			)
 			(fill yes)
 			(layer "F.Cu")
-			(uuid "13935bd7-4455-4f03-a009-52f5c3e3b7f7")
+			(uuid "96be4fab-76e8-44a4-9c08-03b735186f6e")
 		)
 		(fp_rect
 			(start -3.8 -3.8)
@@ -240,7 +264,7 @@
 			)
 			(fill yes)
 			(layer "F.Mask")
-			(uuid "8cbf3952-8010-402b-970a-33710a7bf785")
+			(uuid "9612e9c9-7391-430b-b62c-5ab5ef85dd83")
 		)
 		(fp_rect
 			(start 3.4 3.4)
@@ -251,7 +275,7 @@
 			)
 			(fill yes)
 			(layer "F.Mask")
-			(uuid "00da00d8-10c9-4458-971e-d29360fdffcd")
+			(uuid "48aeb94f-a5d3-4899-ae57-390ea9b93a41")
 		)
 		(fp_rect
 			(start -1.5 -1.5)
@@ -262,7 +286,19 @@
 			)
 			(fill yes)
 			(layer "F.CrtYd")
-			(uuid "ceead232-283e-4c0c-a000-65e42cc968b5")
+			(uuid "78b017be-e433-4993-9199-5c4975e6fe07")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0.2 7.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "8e246416-174d-4da1-a900-9b931f63cd72")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(pad "1" smd roundrect
 			(at -1.875 -3.65)
@@ -272,7 +308,7 @@
 			(net "/GPIO16")
 			(pinfunction "GPIO16_1")
 			(pintype "bidirectional")
-			(uuid "f81439ad-a6a9-433a-915c-2abdcc992dd9")
+			(uuid "5303554e-b765-4e2f-9694-d6205e412afa")
 		)
 		(pad "2" smd roundrect
 			(at -1.625 -3.65)
@@ -282,7 +318,7 @@
 			(net "/GPIO17")
 			(pinfunction "GPIO17_2")
 			(pintype "bidirectional")
-			(uuid "4bc34ef2-6a41-4282-a750-fe4a4ea1c03f")
+			(uuid "7c2ab763-b5cd-40b9-bb85-c59255880df2")
 		)
 		(pad "3" smd roundrect
 			(at -1.375 -3.65)
@@ -292,7 +328,7 @@
 			(net "/GPIO18")
 			(pinfunction "GPIO18_3")
 			(pintype "bidirectional")
-			(uuid "7ded6450-7f6c-4618-80d6-458617a83e54")
+			(uuid "d86f848a-3532-404e-90b1-449066d8bdff")
 		)
 		(pad "4" smd roundrect
 			(at -1.125 -3.65)
@@ -302,7 +338,7 @@
 			(net "/GPIO19")
 			(pinfunction "GPIO19_4")
 			(pintype "bidirectional")
-			(uuid "fc5c201e-17ca-4272-aae5-80aaeb984a19")
+			(uuid "8b6e9a42-1478-421e-b2cf-909cf9d0b50a")
 		)
 		(pad "5" smd roundrect
 			(at -0.875 -3.65)
@@ -312,7 +348,7 @@
 			(net "/GPIO20")
 			(pinfunction "GPIO20_5")
 			(pintype "bidirectional")
-			(uuid "6c50dfef-f1a0-4b9d-96ee-faa0bdb82275")
+			(uuid "4af06911-4267-417e-8a61-4329a89d9f84")
 		)
 		(pad "6" smd roundrect
 			(at -0.625 -3.65)
@@ -322,7 +358,7 @@
 			(net "/GPIO21")
 			(pinfunction "GPIO21_6")
 			(pintype "bidirectional")
-			(uuid "34dacaf2-cfe2-4160-8e20-f62753d6b8e9")
+			(uuid "10159263-0522-4799-b87d-a97b551f7756")
 		)
 		(pad "7" smd roundrect
 			(at -0.375 -3.65)
@@ -332,7 +368,7 @@
 			(net "/GPIO22")
 			(pinfunction "GPIO22_7")
 			(pintype "bidirectional")
-			(uuid "709ba662-fd3f-481e-9311-3a83fd6c3167")
+			(uuid "b4510163-68dc-473c-b750-5bda35f34e56")
 		)
 		(pad "8" smd roundrect
 			(at -0.125 -3.65)
@@ -342,7 +378,7 @@
 			(net "/GPIO23")
 			(pinfunction "GPIO23_8")
 			(pintype "bidirectional")
-			(uuid "c9aec10b-1fa9-4c92-8d37-d762cf65ce00")
+			(uuid "dca6bf1b-1b97-42aa-bfd2-1aed96db5b87")
 		)
 		(pad "9" smd roundrect
 			(at 0.125 -3.65)
@@ -352,7 +388,7 @@
 			(net "/GPIO24")
 			(pinfunction "GPIO24_9")
 			(pintype "bidirectional")
-			(uuid "2cd9b70a-9926-4182-bd17-dbcb7d0d36dc")
+			(uuid "cd9941ad-7e4f-4d86-9bd1-2d9a8e4b6f79")
 		)
 		(pad "10" smd roundrect
 			(at 0.375 -3.65)
@@ -362,7 +398,7 @@
 			(net "/GPIO25")
 			(pinfunction "GPIO25_10")
 			(pintype "bidirectional")
-			(uuid "576ba252-484a-4d90-9200-31aa9d711ffa")
+			(uuid "7c77bec6-f8ae-474d-b436-dd07801d3eef")
 		)
 		(pad "11" smd roundrect
 			(at 0.625 -3.65)
@@ -372,7 +408,7 @@
 			(net "/GPIO26")
 			(pinfunction "GPIO26_11")
 			(pintype "bidirectional")
-			(uuid "10e36366-99e1-4e7a-8620-2c63adf3773e")
+			(uuid "bf8af4f0-354b-47b0-b1ea-9b7223c12697")
 		)
 		(pad "12" smd roundrect
 			(at 0.875 -3.65)
@@ -382,7 +418,7 @@
 			(net "/GPIO27")
 			(pinfunction "GPIO27_12")
 			(pintype "bidirectional")
-			(uuid "686301b5-fc0d-4c44-a4f9-0d01fc7f6c35")
+			(uuid "32a77ef2-f676-4805-b051-613e73d25184")
 		)
 		(pad "13" smd roundrect
 			(at 1.125 -3.65)
@@ -392,7 +428,7 @@
 			(net "/GPIO28")
 			(pinfunction "GPIO28_13")
 			(pintype "bidirectional")
-			(uuid "8f831aba-33be-476e-b282-ebb1b75445b4")
+			(uuid "b315ec93-d4ac-4fbe-adf1-67d038c61945")
 		)
 		(pad "14" smd roundrect
 			(at 1.375 -3.65)
@@ -402,7 +438,7 @@
 			(net "/GPIO29")
 			(pinfunction "GPIO29_14")
 			(pintype "bidirectional")
-			(uuid "74dbba7c-e39d-44c2-bef7-db7384351158")
+			(uuid "da928f4e-ca80-4ad1-9dd2-5e84f075767e")
 		)
 		(pad "15" smd roundrect
 			(at 1.625 -3.65)
@@ -412,7 +448,7 @@
 			(net "/GPIO30")
 			(pinfunction "GPIO30_15")
 			(pintype "bidirectional")
-			(uuid "35ccde62-7b42-491c-969f-5d608b95750f")
+			(uuid "68c49c86-2e3d-41f0-af4e-0799815130f7")
 		)
 		(pad "16" smd roundrect
 			(at 1.875 -3.65)
@@ -422,7 +458,7 @@
 			(net "/GPIO31")
 			(pinfunction "GPIO31_16")
 			(pintype "bidirectional")
-			(uuid "4ab35bf3-5c47-4eb2-9beb-6df349f0cdd2")
+			(uuid "b3d645ce-1568-4802-b505-3aaa6a50f1b7")
 		)
 		(pad "17" smd roundrect
 			(at 3.65 -1.875 90)
@@ -432,7 +468,7 @@
 			(net "/INTERNAL_ANALOG_PIN2")
 			(pinfunction "INTERNAL_ANALOG_PIN2_17")
 			(pintype "bidirectional")
-			(uuid "5b2e8fd4-1946-462a-8670-0b8db4488e26")
+			(uuid "b94d058c-8450-4cbb-ba63-8ea4bf1c6cfe")
 		)
 		(pad "18" smd roundrect
 			(at 3.65 -1.625 90)
@@ -442,7 +478,7 @@
 			(net "/INTERNAL_ANALOG_PIN1")
 			(pinfunction "INTERNAL_ANALOG_PIN1_18")
 			(pintype "bidirectional")
-			(uuid "d863d9ef-8913-469d-b48c-0b42ced6bbcc")
+			(uuid "bed9d077-5a00-42a9-ba1f-fcd50892db12")
 		)
 		(pad "19" smd roundrect
 			(at 3.65 -1.375 90)
@@ -452,7 +488,7 @@
 			(net "/INTERNAL_ANALOG_PIN0")
 			(pinfunction "INTERNAL_ANALOG_PIN0_19")
 			(pintype "bidirectional")
-			(uuid "de5dc601-5d29-45d8-b32b-f6b94e73d610")
+			(uuid "4572b2e3-55d7-43a6-910e-c223f205bd47")
 		)
 		(pad "20" smd roundrect
 			(at 3.65 -1.125 90)
@@ -462,7 +498,7 @@
 			(net "/ETHERNET_DN")
 			(pinfunction "ETHERNET_DN_20")
 			(pintype "bidirectional")
-			(uuid "c04a5e33-de0e-43e9-bd91-2b4bd1daf259")
+			(uuid "925d169c-749b-4872-92e7-7f79571c9eaf")
 		)
 		(pad "21" smd roundrect
 			(at 3.65 -0.875 90)
@@ -472,7 +508,7 @@
 			(net "/ETHERNET_DP")
 			(pinfunction "ETHERNET_DP_21")
 			(pintype "bidirectional")
-			(uuid "ce82f16d-ecdb-4c49-989f-f634d4702876")
+			(uuid "0fc2cfad-2303-40d5-b0ca-c24c5a0dde62")
 		)
 		(pad "22" smd roundrect
 			(at 3.65 -0.625 90)
@@ -482,7 +518,7 @@
 			(net "/ICELAB_ANALOG_PIN3")
 			(pinfunction "ICELAB_ANALOG_PIN3_22")
 			(pintype "bidirectional")
-			(uuid "a6ca5c9e-986a-4df9-b630-dceed21e4bb6")
+			(uuid "3245afaf-c9fd-4d95-86de-db151cdb8842")
 		)
 		(pad "23" smd roundrect
 			(at 3.65 -0.375 90)
@@ -492,7 +528,7 @@
 			(net "/ICELAB_ANALOG_PIN2")
 			(pinfunction "ICELAB_ANALOG_PIN2_23")
 			(pintype "bidirectional")
-			(uuid "6d688503-e91c-42bd-a6e9-26b17b9dc77b")
+			(uuid "677d0ae2-9333-4075-aeda-6fb5bbc3fcf0")
 		)
 		(pad "24" smd roundrect
 			(at 3.65 -0.125 90)
@@ -502,7 +538,7 @@
 			(net "/ICELAB_ANALOG_PIN1")
 			(pinfunction "ICELAB_ANALOG_PIN1_24")
 			(pintype "bidirectional")
-			(uuid "4a463fa1-f805-4b6f-973d-9b52a6c02229")
+			(uuid "fb608d59-ddad-463e-91a1-f60193fdf02c")
 		)
 		(pad "25" smd roundrect
 			(at 3.65 0.125 90)
@@ -512,7 +548,7 @@
 			(net "/ICELAB_ANALOG_PIN0")
 			(pinfunction "ICELAB_ANALOG_PIN0_25")
 			(pintype "bidirectional")
-			(uuid "918e0728-c954-45a7-8e54-3ba9eb27e61d")
+			(uuid "7a6915d6-64a9-42a3-be44-ac867b802fde")
 		)
 		(pad "26" smd roundrect
 			(at 3.65 0.375 90)
@@ -522,17 +558,17 @@
 			(net "/TDMS_CLK")
 			(pinfunction "TDMS_CLK_26")
 			(pintype "output")
-			(uuid "d83a62ba-7a1d-4cb0-ab49-cafdb5a07811")
+			(uuid "9fdb1cd6-1da1-485e-8dde-9765380fb988")
 		)
 		(pad "27" smd roundrect
 			(at 3.65 0.625 90)
 			(size 0.15 0.3)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
-			(net "/TMDS_R")
-			(pinfunction "TMDS_R_27")
+			(net "/TDMS_B")
+			(pinfunction "TDMS_B_27")
 			(pintype "output")
-			(uuid "ec3d26ff-9c46-43a2-aaa2-1bfefada126d")
+			(uuid "6e8c0592-6626-467c-a2ac-ff64454d7779")
 		)
 		(pad "28" smd roundrect
 			(at 3.65 0.875 90)
@@ -542,17 +578,17 @@
 			(net "/TDMS_G")
 			(pinfunction "TDMS_G_28")
 			(pintype "output")
-			(uuid "6eccc530-a7a1-442a-8099-b514afd08143")
+			(uuid "be1d9991-72d1-41b2-94e6-e1c288878163")
 		)
 		(pad "29" smd roundrect
 			(at 3.65 1.125 90)
 			(size 0.15 0.3)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
-			(net "/TDMS_B")
-			(pinfunction "TDMS_B_29")
+			(net "/TMDS_R")
+			(pinfunction "TMDS_R_29")
 			(pintype "output")
-			(uuid "e541e57a-6ebb-4f51-bd0b-7fa205abfe67")
+			(uuid "db4fb0cf-d285-46a4-8a5c-8a5a970512d1")
 		)
 		(pad "30" smd roundrect
 			(at 3.65 1.375 90)
@@ -562,7 +598,7 @@
 			(net "/USB_DP_UP")
 			(pinfunction "USB_DP_UP_30")
 			(pintype "bidirectional")
-			(uuid "d5465398-a1dd-462f-ba27-230e802eec0c")
+			(uuid "40bd79c1-07fa-4c0b-8fce-3b8d84a7cc0c")
 		)
 		(pad "31" smd roundrect
 			(at 3.65 1.625 90)
@@ -572,7 +608,7 @@
 			(net "/USB_DN")
 			(pinfunction "USB_DN_31")
 			(pintype "bidirectional")
-			(uuid "697d26e7-e4a9-45b9-bcd1-ac560e4606a0")
+			(uuid "17acff74-ed31-451d-b6c0-6b1eaa5315ae")
 		)
 		(pad "32" smd roundrect
 			(at 3.65 1.875 90)
@@ -582,7 +618,7 @@
 			(net "/USB_DP")
 			(pinfunction "USB_DP_32")
 			(pintype "bidirectional")
-			(uuid "083e4017-f808-407c-b841-822ae99845e2")
+			(uuid "c81cee77-0b79-4d59-9b99-dc184b70af12")
 		)
 		(pad "33" smd roundrect
 			(at 1.875 3.65 180)
@@ -592,7 +628,7 @@
 			(net "/GPIO15")
 			(pinfunction "GPIO15_33")
 			(pintype "bidirectional")
-			(uuid "203e9300-82d0-4d07-9e3f-e2a1d5376d79")
+			(uuid "8f6d768b-c428-48c0-913f-104bce03cb0d")
 		)
 		(pad "34" smd roundrect
 			(at 1.625 3.65 180)
@@ -602,7 +638,7 @@
 			(net "/GPIO14")
 			(pinfunction "GPIO14_34")
 			(pintype "bidirectional")
-			(uuid "0653c9a5-e091-46e3-b4ae-e300b27744be")
+			(uuid "d44beb67-2767-4fc6-8628-e67faec98691")
 		)
 		(pad "35" smd roundrect
 			(at 1.375 3.65 180)
@@ -612,7 +648,7 @@
 			(net "/GPIO13")
 			(pinfunction "GPIO13_35")
 			(pintype "bidirectional")
-			(uuid "90aa0d93-4174-4fb5-af5b-f57f26212b43")
+			(uuid "98a9b3e1-99d7-4629-b774-3796280abaa3")
 		)
 		(pad "36" smd roundrect
 			(at 1.125 3.65 180)
@@ -622,7 +658,7 @@
 			(net "/GPIO12")
 			(pinfunction "GPIO12_36")
 			(pintype "bidirectional")
-			(uuid "02f3583a-706f-4b85-ab6f-dd82adc067f9")
+			(uuid "db205cee-1af6-4a1b-8607-a3b006cd986a")
 		)
 		(pad "37" smd roundrect
 			(at 0.875 3.65 180)
@@ -632,7 +668,7 @@
 			(net "/GPIO11")
 			(pinfunction "GPIO11_37")
 			(pintype "bidirectional")
-			(uuid "4d40eb0d-19aa-4760-ba50-9e3dfba44d85")
+			(uuid "d6c14eb6-f250-496c-84a6-c3d836e50aab")
 		)
 		(pad "38" smd roundrect
 			(at 0.625 3.65 180)
@@ -642,7 +678,7 @@
 			(net "/GPIO10")
 			(pinfunction "GPIO10_38")
 			(pintype "bidirectional")
-			(uuid "2848fa95-1d7f-49b0-9c09-67464bccdea1")
+			(uuid "36c49043-4b25-4f67-b4cc-60f994608b60")
 		)
 		(pad "39" smd roundrect
 			(at 0.375 3.65 180)
@@ -652,7 +688,7 @@
 			(net "/GPIO9")
 			(pinfunction "GPIO9_39")
 			(pintype "bidirectional")
-			(uuid "6500e1b7-713c-4f40-bbf4-c55265f093e7")
+			(uuid "c3f732a0-7b8e-40f2-95ec-7ca9bbd993e9")
 		)
 		(pad "40" smd roundrect
 			(at 0.125 3.65 180)
@@ -662,7 +698,7 @@
 			(net "/GPIO8")
 			(pinfunction "GPIO8_40")
 			(pintype "bidirectional")
-			(uuid "bd9a3fe7-c4d2-4685-8083-b0a37a22d3fb")
+			(uuid "99c71865-6707-4c0a-abf9-36cbe9c9da9f")
 		)
 		(pad "41" smd roundrect
 			(at -0.125 3.65 180)
@@ -672,7 +708,7 @@
 			(net "/GPIO7")
 			(pinfunction "GPIO7_41")
 			(pintype "bidirectional")
-			(uuid "01218ac5-1dea-4596-9de7-5d8e234bdf9d")
+			(uuid "d40347cd-e095-498a-9a0e-d117ce96c629")
 		)
 		(pad "42" smd roundrect
 			(at -0.375 3.65 180)
@@ -682,7 +718,7 @@
 			(net "/GPIO6")
 			(pinfunction "GPIO6_42")
 			(pintype "bidirectional")
-			(uuid "dabcd925-f375-4af1-94f8-d78c25677785")
+			(uuid "d78fa751-1959-4973-b8cc-23e3c996551e")
 		)
 		(pad "43" smd roundrect
 			(at -0.625 3.65 180)
@@ -692,7 +728,7 @@
 			(net "/GPIO5")
 			(pinfunction "GPIO5_43")
 			(pintype "bidirectional")
-			(uuid "b75ff346-fd7a-42bf-a21a-ab7a09a40686")
+			(uuid "2ea334df-a34c-4c2c-878b-fb0db58c6183")
 		)
 		(pad "44" smd roundrect
 			(at -0.875 3.65 180)
@@ -702,7 +738,7 @@
 			(net "/GPIO4")
 			(pinfunction "GPIO4_44")
 			(pintype "bidirectional")
-			(uuid "9d25db56-ecbd-4772-8c3f-959b5d719044")
+			(uuid "4b1a75d7-b82e-407f-8177-11154251c498")
 		)
 		(pad "45" smd roundrect
 			(at -1.125 3.65 180)
@@ -712,7 +748,7 @@
 			(net "/GPIO3")
 			(pinfunction "GPIO3_45")
 			(pintype "bidirectional")
-			(uuid "107e60b5-bb1b-438b-a3a1-a7ec654d5cbf")
+			(uuid "6d1b407b-765c-46b6-8cb1-904684c333b1")
 		)
 		(pad "46" smd roundrect
 			(at -1.375 3.65 180)
@@ -722,7 +758,7 @@
 			(net "/GPIO2")
 			(pinfunction "GPIO2_46")
 			(pintype "bidirectional")
-			(uuid "7a9fd8dc-2f18-439b-a52e-dc005f65f992")
+			(uuid "a4b405fa-5562-4149-a46f-af03125507ff")
 		)
 		(pad "47" smd roundrect
 			(at -1.625 3.65 180)
@@ -732,7 +768,7 @@
 			(net "/GPIO1")
 			(pinfunction "GPIO1_47")
 			(pintype "bidirectional")
-			(uuid "ee745d46-65a3-4ff5-9993-4f87181ba111")
+			(uuid "002b398b-ab72-4540-a73a-99d47238c41f")
 		)
 		(pad "48" smd roundrect
 			(at -1.875 3.65 180)
@@ -742,7 +778,7 @@
 			(net "/GPIO0")
 			(pinfunction "GPIO0_48")
 			(pintype "bidirectional")
-			(uuid "e620974d-ddc4-48fd-bbf7-2d719bdab47e")
+			(uuid "1697f6fb-d5fb-48fa-ab04-d664df001cfe")
 		)
 		(pad "49" smd roundrect
 			(at -3.65 1.875 270)
@@ -752,7 +788,7 @@
 			(net "/FPGA_MODE")
 			(pinfunction "FPGA_MODE_49")
 			(pintype "input")
-			(uuid "eedb6c3c-5b8d-451d-8aae-598d49cfdc4d")
+			(uuid "7fe040f9-7df7-4cf6-96b8-de0afb83c621")
 		)
 		(pad "50" smd roundrect
 			(at -3.65 1.625 270)
@@ -762,7 +798,7 @@
 			(net "/CONFIG_TRIGGER")
 			(pinfunction "CONFIG_TRIGGER_50")
 			(pintype "output")
-			(uuid "dc8aea75-001c-4aa2-9ab1-7c24fa906886")
+			(uuid "1e76cc33-e138-4548-809a-f6e7a34bb71b")
 		)
 		(pad "51" smd roundrect
 			(at -3.65 1.375 270)
@@ -772,7 +808,7 @@
 			(net "/CONFIG_BUSY")
 			(pinfunction "CONFIG_BUSY_51")
 			(pintype "output")
-			(uuid "19bd5354-2d84-480e-a79f-5d05d0f35dc2")
+			(uuid "8d8f289a-e87a-4029-a975-50f44f736dc1")
 		)
 		(pad "52" smd roundrect
 			(at -3.65 1.125 270)
@@ -782,7 +818,7 @@
 			(net "/CONFIG_CONFIGURED")
 			(pinfunction "CONFIG_CONFIGURED_52")
 			(pintype "input")
-			(uuid "a59a2e9f-c238-4f6f-a264-e6f33a75ead1")
+			(uuid "50b65ee5-ec86-4a57-9c99-0b0133a01dc3")
 		)
 		(pad "53" smd roundrect
 			(at -3.65 0.875 270)
@@ -792,7 +828,7 @@
 			(net "/PUDDING_I_OUT")
 			(pinfunction "PUDDING_I_OUT_53")
 			(pintype "bidirectional")
-			(uuid "e300b540-15ff-45f1-84d9-88f6e17f022c")
+			(uuid "db96fe24-ca6b-4224-8c06-b8fd45b52cb6")
 		)
 		(pad "54" smd roundrect
 			(at -3.65 0.625 270)
@@ -802,7 +838,7 @@
 			(net "/PUDDING_I_IN")
 			(pinfunction "PUDDING_I_IN_54")
 			(pintype "bidirectional")
-			(uuid "58b9b473-6b0f-4040-8138-27405d2ebea6")
+			(uuid "cf802745-380e-42da-98c9-5d8d3c30bf7d")
 		)
 		(pad "55" smd roundrect
 			(at -3.65 0.375 270)
@@ -812,7 +848,7 @@
 			(net "/RESET_N")
 			(pinfunction "RESET_N_55")
 			(pintype "input")
-			(uuid "d6a192b3-0c27-4d89-9b6b-aaeb973578f2")
+			(uuid "b7650072-5be6-4f1b-b58e-2ba9e4043453")
 		)
 		(pad "56" smd roundrect
 			(at -3.65 0.125 270)
@@ -822,27 +858,27 @@
 			(net "/CLOCK")
 			(pinfunction "CLOCK_56")
 			(pintype "input")
-			(uuid "ed639097-1e30-4ced-b8b7-fec329b8cd5e")
+			(uuid "713f4476-aa54-43ad-ba73-04d5a34516cc")
 		)
 		(pad "57" smd roundrect
 			(at -3.65 -0.125 270)
 			(size 0.15 0.3)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
-			(net "/FPGA_CS_N")
-			(pinfunction "FPGA_CS_N_57")
+			(net "/FPGA_SCLK")
+			(pinfunction "FPGA_SCLK_57")
 			(pintype "bidirectional")
-			(uuid "ff47788b-283d-4c17-b3b6-a91c0aadcbda")
+			(uuid "934a61fc-21e2-4ae5-85e5-6e5dbb080806")
 		)
 		(pad "58" smd roundrect
 			(at -3.65 -0.375 270)
 			(size 0.15 0.3)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.15)
-			(net "/FPGA_SCLK")
-			(pinfunction "FPGA_SCLK_58")
+			(net "/FPGA_CS_N")
+			(pinfunction "FPGA_CS_N_58")
 			(pintype "bidirectional")
-			(uuid "c7b821de-3c66-46fa-b0df-b6267ee24559")
+			(uuid "96bfa394-2323-4d93-b0e7-6f6103b6864f")
 		)
 		(pad "59" smd roundrect
 			(at -3.65 -0.625 270)
@@ -852,7 +888,7 @@
 			(net "/FPGA_MOSI")
 			(pinfunction "FPGA_MOSI_59")
 			(pintype "bidirectional")
-			(uuid "315fd58f-7137-4e20-8d76-96f986d6d7d9")
+			(uuid "4b0d5c2a-6585-422b-ac15-d21c62102a2f")
 		)
 		(pad "60" smd roundrect
 			(at -3.65 -0.875 270)
@@ -862,7 +898,7 @@
 			(net "/FPGA_MISO")
 			(pinfunction "FPGA_MISO_60")
 			(pintype "bidirectional")
-			(uuid "810e46da-f93a-46f7-b33f-4d48873eec3a")
+			(uuid "35663db3-5e06-460a-87c4-0d3b18d473ef")
 		)
 		(pad "61" smd roundrect
 			(at -3.65 -1.125 270)
@@ -872,7 +908,7 @@
 			(net "/FPGA_CONFIG_SLOT[0]")
 			(pinfunction "FPGA_CONFIG_SLOT[0]_61")
 			(pintype "input")
-			(uuid "5fe8f27f-6532-4a34-ba59-71aac3ee5d3d")
+			(uuid "eddee05a-162f-47f7-9780-ede497a44249")
 		)
 		(pad "62" smd roundrect
 			(at -3.65 -1.375 270)
@@ -882,7 +918,7 @@
 			(net "/FPGA_CONFIG_SLOT[1]")
 			(pinfunction "FPGA_CONFIG_SLOT[1]_62")
 			(pintype "input")
-			(uuid "3f323e62-34e1-407f-9c2e-56b15302cfa2")
+			(uuid "b27dcae2-d1e9-4167-8d35-ba2c8569f94d")
 		)
 		(pad "63" smd roundrect
 			(at -3.65 -1.625 270)
@@ -892,7 +928,7 @@
 			(net "/FPGA_CONFIG_SLOT[2]")
 			(pinfunction "FPGA_CONFIG_SLOT[2]_63")
 			(pintype "input")
-			(uuid "27ea947f-6466-43e1-a65f-3e8277d7c64e")
+			(uuid "b1a63ce1-ce38-41fb-8e50-54a28fdc3431")
 		)
 		(pad "64" smd roundrect
 			(at -3.65 -1.875 270)
@@ -902,7 +938,7 @@
 			(net "/FPGA_CONFIG_SLOT[3]")
 			(pinfunction "FPGA_CONFIG_SLOT[3]_64")
 			(pintype "input")
-			(uuid "9976467b-ff25-4106-a0bf-e57b04a60804")
+			(uuid "12e539e5-291f-46b6-a622-c6abe97b7e78")
 		)
 		(pad "VDD" smd roundrect
 			(at -2.5 0 180)
@@ -912,7 +948,7 @@
 			(net "/VDD")
 			(pinfunction "VDD_VDD")
 			(pintype "power_in")
-			(uuid "7647c5e9-09cf-4c97-a457-8e57e47b4d57")
+			(uuid "e22c8bbf-e046-439b-a9c4-a49f52efbbe6")
 		)
 		(pad "VDD" smd roundrect
 			(at 0 -2.5 90)
@@ -922,7 +958,7 @@
 			(net "/VDD")
 			(pinfunction "VDD_VDD")
 			(pintype "power_in")
-			(uuid "973b2108-a0be-45df-ae0c-74ece0b4707e")
+			(uuid "c57fc3d9-76be-46c7-a76a-bfd22b2186c7")
 		)
 		(pad "VDD" smd roundrect
 			(at 0 2.5 270)
@@ -932,7 +968,7 @@
 			(net "/VDD")
 			(pinfunction "VDD_VDD")
 			(pintype "power_in")
-			(uuid "054d487c-37ec-4903-92f2-afa896d670ba")
+			(uuid "423cdc41-a69b-42de-ad53-160f5e7ccb8c")
 		)
 		(pad "VDD" smd roundrect
 			(at 2.5 0)
@@ -942,7 +978,7 @@
 			(net "/VDD")
 			(pinfunction "VDD_VDD")
 			(pintype "power_in")
-			(uuid "9d0f005b-9abd-42ba-b63d-4391ab6463b3")
+			(uuid "7856ebdd-cdd8-4ab3-974d-6acea2654416")
 		)
 		(pad "VDDIO" smd roundrect
 			(at -2.9 0 180)
@@ -952,7 +988,7 @@
 			(net "/VDDIO")
 			(pinfunction "VDDIO_VDDIO")
 			(pintype "power_in")
-			(uuid "703683bc-3da8-4555-a700-e6c660c7884d")
+			(uuid "865ae79d-c0b3-4de8-b378-37b75944b171")
 		)
 		(pad "VDDIO" smd roundrect
 			(at 0 -2.9 90)
@@ -962,7 +998,7 @@
 			(net "/VDDIO")
 			(pinfunction "VDDIO_VDDIO")
 			(pintype "power_in")
-			(uuid "a5df7304-ee46-442f-9331-5ede1b74d5ed")
+			(uuid "26d807c3-c25d-414a-9ef2-aa237bc3c987")
 		)
 		(pad "VDDIO" smd roundrect
 			(at 0 2.9 270)
@@ -972,7 +1008,7 @@
 			(net "/VDDIO")
 			(pinfunction "VDDIO_VDDIO")
 			(pintype "power_in")
-			(uuid "c0acea20-1533-4188-a0fa-5a32497062fe")
+			(uuid "cf92a610-6e0d-451e-ac48-b733f6079957")
 		)
 		(pad "VDDIO" smd roundrect
 			(at 2.9 0)
@@ -982,7 +1018,7 @@
 			(net "/VDDIO")
 			(pinfunction "VDDIO_VDDIO")
 			(pintype "power_in")
-			(uuid "e047e847-7288-4937-8e9d-08a86bf63661")
+			(uuid "d13689b6-9b86-4e76-9ee5-d079f5c8c491")
 		)
 		(pad "VSS" smd roundrect
 			(at -2.1 0 180)
@@ -992,7 +1028,7 @@
 			(net "/GND")
 			(pinfunction "GND_VSS")
 			(pintype "power_in")
-			(uuid "beb64fd3-32e0-49ab-a850-b06c86a09b6e")
+			(uuid "a488e1b2-fef4-458b-b084-f9882bc5e36a")
 		)
 		(pad "VSS" smd roundrect
 			(at 0 -2.1 90)
@@ -1002,7 +1038,7 @@
 			(net "/GND")
 			(pinfunction "GND_VSS")
 			(pintype "power_in")
-			(uuid "4c2a5d90-2233-4a17-9439-25075c97de28")
+			(uuid "718f711f-54ae-4707-bbc9-f55cd5edfa6e")
 		)
 		(pad "VSS" smd roundrect
 			(at 0 2.1 270)
@@ -1012,7 +1048,7 @@
 			(net "/GND")
 			(pinfunction "GND_VSS")
 			(pintype "power_in")
-			(uuid "782a14b9-c42b-4e7a-ba3b-f3df54cb2d25")
+			(uuid "f75be240-d451-4a99-ba36-9fc282211ce1")
 		)
 		(pad "VSS" smd roundrect
 			(at 2.1 0)
@@ -1022,7 +1058,7 @@
 			(net "/GND")
 			(pinfunction "GND_VSS")
 			(pintype "power_in")
-			(uuid "1170c438-c0c1-4eff-ba66-6d7eaca0df6b")
+			(uuid "9493b27b-8442-40c3-992d-c00e8b2b04c5")
 		)
 		(embedded_fonts no)
 	)
@@ -3793,7 +3829,7 @@
 			(at -5.6 -1.355 180)
 			(size 0.23 0.66)
 			(layers "B.Cu")
-			(net "/TMDS_R")
+			(net "/TDMS_B")
 			(pinfunction "7_7")
 			(pintype "passive")
 			(uuid "d6ad1bbc-cd48-4655-902b-c486db7e1355")
@@ -3829,7 +3865,7 @@
 			(at -4.8 -1.355 180)
 			(size 0.23 0.66)
 			(layers "B.Cu")
-			(net "/TDMS_B")
+			(net "/TMDS_R")
 			(pinfunction "11_11")
 			(pintype "passive")
 			(uuid "ab37e581-382f-45b5-aa6a-23ea5fe7d563")
@@ -4306,7 +4342,7 @@
 			(at 5.6 1.355 180)
 			(size 0.23 0.66)
 			(layers "B.Cu")
-			(net "/FPGA_SCLK")
+			(net "/FPGA_CS_N")
 			(pinfunction "64_64")
 			(pintype "passive")
 			(uuid "e64bdce4-de06-4dc9-a802-a0cfd2e856cb")
@@ -4324,7 +4360,7 @@
 			(at 6 1.355 180)
 			(size 0.23 0.66)
 			(layers "B.Cu")
-			(net "/FPGA_CS_N")
+			(net "/FPGA_SCLK")
 			(pinfunction "66_66")
 			(pintype "passive")
 			(uuid "755278c9-02b5-48a8-ba32-aac018ff5219")
@@ -5973,76 +6009,76 @@
 		(uuid "ab04ea46-1b79-43c3-baf6-9847b0870e34")
 	)
 	(segment
-		(start 57.6 53.446446)
-		(end 55.5 51.346446)
+		(start 55 51.546447)
+		(end 54.578554 51.125)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/TMDS_R")
-		(uuid "49eccdeb-623d-4c8e-b86f-b24e335127c9")
+		(uuid "453a8ad9-114a-4286-9ec7-f952aefe9679")
 	)
 	(segment
-		(start 54.785662 50.625001)
-		(end 53.65 50.625)
+		(start 56.499994 54)
+		(end 56.499994 53.053548)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/TMDS_R")
-		(uuid "4df9d29a-db44-48f1-8c78-a055512f6d80")
+		(uuid "a9b64e70-a21a-442d-a669-16ac347bd618")
 	)
 	(segment
-		(start 55.5 51.339341)
-		(end 54.785662 50.625001)
+		(start 56.499994 53.053548)
+		(end 55 51.553554)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/TMDS_R")
-		(uuid "5456f6cd-4d9b-4516-bcf6-a3f6525ea50c")
+		(uuid "ae3f400c-ee6d-4c43-9692-793f3d9fb100")
 	)
 	(segment
-		(start 55.5 51.346446)
-		(end 55.5 51.339341)
+		(start 55 51.553554)
+		(end 55 51.546447)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/TMDS_R")
-		(uuid "78c3dbc1-61f5-4470-9069-89c1cb4a5acb")
+		(uuid "cf4058e8-7d29-4b89-aa3f-0a0be06e8bfc")
 	)
 	(segment
-		(start 57.6 54)
-		(end 57.6 53.446446)
+		(start 54.578554 51.125)
+		(end 53.65 51.125)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/TMDS_R")
-		(uuid "7e9aabf2-82ff-45d5-8326-516fd401bae9")
+		(uuid "d1d39d27-5922-43d1-a8f1-7c53a6e5e870")
 	)
 	(via
-		(at 57.6 54)
+		(at 56.499994 54)
 		(size 0.4)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
 		(net "/TMDS_R")
-		(uuid "5a6119ec-0222-4c37-99c5-028fa9caaeed")
+		(uuid "806af8b5-879f-4796-9842-21600db4d712")
 	)
 	(segment
-		(start 57.6 53.76)
-		(end 55.635 51.795)
+		(start 54.835 51.7486)
+		(end 54.835 51.315)
 		(width 0.15)
 		(layer "B.Cu")
 		(net "/TMDS_R")
-		(uuid "62d94feb-9fe0-4be3-aedf-90e1b6345d7e")
+		(uuid "0ed30047-ea27-4489-bdc5-805187a2c41b")
 	)
 	(segment
-		(start 57.6 54)
-		(end 57.6 53.76)
+		(start 56.499994 53.413594)
+		(end 54.835 51.7486)
 		(width 0.15)
 		(layer "B.Cu")
 		(net "/TMDS_R")
-		(uuid "d80a2691-c00f-4c28-9a4f-fe6d144a6cdc")
+		(uuid "7d0dcdd7-877e-41d8-89e1-10c186bb160b")
 	)
 	(segment
-		(start 55.635 51.795)
-		(end 55.635 51.315)
+		(start 56.499994 54)
+		(end 56.499994 53.413594)
 		(width 0.15)
 		(layer "B.Cu")
 		(net "/TMDS_R")
-		(uuid "e313cfd8-f41e-4bd9-af7c-3f6f947332f8")
+		(uuid "ec525fdf-fd31-49d1-a6ee-7040ba4e4d40")
 	)
 	(segment
 		(start 54.682108 50.875001)
@@ -6117,76 +6153,76 @@
 		(uuid "820a4ef7-d75f-4553-b35a-ebfbbb62081d")
 	)
 	(segment
-		(start 55 51.546447)
-		(end 54.578554 51.125)
+		(start 57.6 53.446446)
+		(end 55.5 51.346446)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/TDMS_B")
-		(uuid "453a8ad9-114a-4286-9ec7-f952aefe9679")
+		(uuid "49eccdeb-623d-4c8e-b86f-b24e335127c9")
 	)
 	(segment
-		(start 56.499994 54)
-		(end 56.499994 53.053548)
+		(start 54.785662 50.625001)
+		(end 53.65 50.625)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/TDMS_B")
-		(uuid "a9b64e70-a21a-442d-a669-16ac347bd618")
+		(uuid "4df9d29a-db44-48f1-8c78-a055512f6d80")
 	)
 	(segment
-		(start 56.499994 53.053548)
-		(end 55 51.553554)
+		(start 55.5 51.339341)
+		(end 54.785662 50.625001)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/TDMS_B")
-		(uuid "ae3f400c-ee6d-4c43-9692-793f3d9fb100")
+		(uuid "5456f6cd-4d9b-4516-bcf6-a3f6525ea50c")
 	)
 	(segment
-		(start 55 51.553554)
-		(end 55 51.546447)
+		(start 55.5 51.346446)
+		(end 55.5 51.339341)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/TDMS_B")
-		(uuid "cf4058e8-7d29-4b89-aa3f-0a0be06e8bfc")
+		(uuid "78c3dbc1-61f5-4470-9069-89c1cb4a5acb")
 	)
 	(segment
-		(start 54.578554 51.125)
-		(end 53.65 51.125)
+		(start 57.6 54)
+		(end 57.6 53.446446)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/TDMS_B")
-		(uuid "d1d39d27-5922-43d1-a8f1-7c53a6e5e870")
+		(uuid "7e9aabf2-82ff-45d5-8326-516fd401bae9")
 	)
 	(via
-		(at 56.499994 54)
+		(at 57.6 54)
 		(size 0.4)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
 		(net "/TDMS_B")
-		(uuid "806af8b5-879f-4796-9842-21600db4d712")
+		(uuid "5a6119ec-0222-4c37-99c5-028fa9caaeed")
 	)
 	(segment
-		(start 54.835 51.7486)
-		(end 54.835 51.315)
+		(start 57.6 53.76)
+		(end 55.635 51.795)
 		(width 0.15)
 		(layer "B.Cu")
 		(net "/TDMS_B")
-		(uuid "0ed30047-ea27-4489-bdc5-805187a2c41b")
+		(uuid "62d94feb-9fe0-4be3-aedf-90e1b6345d7e")
 	)
 	(segment
-		(start 56.499994 53.413594)
-		(end 54.835 51.7486)
+		(start 57.6 54)
+		(end 57.6 53.76)
 		(width 0.15)
 		(layer "B.Cu")
 		(net "/TDMS_B")
-		(uuid "7d0dcdd7-877e-41d8-89e1-10c186bb160b")
+		(uuid "d80a2691-c00f-4c28-9a4f-fe6d144a6cdc")
 	)
 	(segment
-		(start 56.499994 54)
-		(end 56.499994 53.413594)
+		(start 55.635 51.795)
+		(end 55.635 51.315)
 		(width 0.15)
 		(layer "B.Cu")
 		(net "/TDMS_B")
-		(uuid "ec525fdf-fd31-49d1-a6ee-7040ba4e4d40")
+		(uuid "e313cfd8-f41e-4bd9-af7c-3f6f947332f8")
 	)
 	(segment
 		(start 55.949991 52.857099)
@@ -7815,7 +7851,7 @@
 		(end 43.8 49.4)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "/FPGA_CS_N")
+		(net "/FPGA_SCLK")
 		(uuid "6e0236aa-0a16-4b93-9a13-0dc0f6d55e5e")
 	)
 	(segment
@@ -7823,7 +7859,7 @@
 		(end 44.275 49.875)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "/FPGA_CS_N")
+		(net "/FPGA_SCLK")
 		(uuid "bb5acc1f-e846-42b2-971d-1c62cd21a8cd")
 	)
 	(via
@@ -7831,7 +7867,7 @@
 		(size 0.4)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/FPGA_CS_N")
+		(net "/FPGA_SCLK")
 		(uuid "71a14551-bac3-4faf-a31d-9c292096dfc1")
 	)
 	(segment
@@ -7839,7 +7875,7 @@
 		(end 44.035 49.165)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/FPGA_CS_N")
+		(net "/FPGA_SCLK")
 		(uuid "d2b31039-08fa-4e1f-b7c5-4843f7691348")
 	)
 	(segment
@@ -7847,7 +7883,7 @@
 		(end 44.035 48.605)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/FPGA_CS_N")
+		(net "/FPGA_SCLK")
 		(uuid "dcea046e-352f-449b-ae57-b03e66e742a4")
 	)
 	(segment
@@ -7855,7 +7891,7 @@
 		(end 44.725 49.625)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "/FPGA_SCLK")
+		(net "/FPGA_CS_N")
 		(uuid "a08b5b38-b8be-4aac-8688-66da2de38dc8")
 	)
 	(segment
@@ -7863,7 +7899,7 @@
 		(end 44.5 49.4)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "/FPGA_SCLK")
+		(net "/FPGA_CS_N")
 		(uuid "eb095a8f-aa32-4a80-b788-bb219da33403")
 	)
 	(via
@@ -7871,7 +7907,7 @@
 		(size 0.4)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/FPGA_SCLK")
+		(net "/FPGA_CS_N")
 		(uuid "e4ea6f31-a30e-4d4f-9630-2f66134a5833")
 	)
 	(segment
@@ -7879,7 +7915,7 @@
 		(end 44.435 48.605)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/FPGA_SCLK")
+		(net "/FPGA_CS_N")
 		(uuid "bd2b0550-395d-4c26-8819-8e795fa1d154")
 	)
 	(segment
@@ -7887,7 +7923,7 @@
 		(end 44.5 48.67)
 		(width 0.15)
 		(layer "B.Cu")
-		(net "/FPGA_SCLK")
+		(net "/FPGA_CS_N")
 		(uuid "c4f73f1f-c8ce-418a-9bf3-f52f67bc4f00")
 	)
 	(segment
