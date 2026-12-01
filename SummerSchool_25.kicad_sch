@@ -14451,7 +14451,7 @@
 		(fields_autoplaced yes)
 		(uuid "20394d41-6eda-4150-b06a-f36e917205e4")
 		(property "Reference" "U5"
-			(at 202.692 131.572 0)
+			(at 202.565 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14460,8 +14460,8 @@
 				)
 			)
 		)
-		(property "Value" "AP7361C-33Y5-13"
-			(at 202.692 134.112 0)
+		(property "Value" "AP7361C-Y5-13"
+			(at 202.565 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17081,7 +17081,7 @@
 				)
 			)
 		)
-		(property "Value" "TLV1117-33"
+		(property "Value" "TLV1117LV-33"
 			(at 38.1 32.766 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17091,7 +17091,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
 			(at 38.1 35.56 0)
 			(hide yes)
 			(show_name no)
