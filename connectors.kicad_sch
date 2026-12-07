@@ -4004,6 +4004,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "summerschool_25_breakout:SummerSchool_Breakout"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5652,6 +5767,12 @@
 		(uuid "3a7f78cb-fd24-44da-bf1f-2efdf1fa1d8b")
 	)
 	(junction
+		(at 76.2 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4bd44977-0d93-4af1-bc5e-823b1f31a754")
+	)
+	(junction
 		(at 110.49 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5920,6 +6041,16 @@
 			(type default)
 		)
 		(uuid "110bf75a-67c7-4fc0-be65-8b0f2ae197ac")
+	)
+	(wire
+		(pts
+			(xy 74.93 85.09) (xy 76.2 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11e6c09d-f0a7-43a2-ae63-09eabc4e566d")
 	)
 	(wire
 		(pts
@@ -6193,16 +6324,6 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 82.55) (xy 80.01 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4acee18b-5d14-463f-a88c-c3bd81fb7397")
-	)
-	(wire
-		(pts
 			(xy 222.25 151.13) (xy 242.57 151.13)
 		)
 		(stroke
@@ -6390,6 +6511,16 @@
 			(type default)
 		)
 		(uuid "7586b46f-24c2-466e-a887-6339c882c1c2")
+	)
+	(wire
+		(pts
+			(xy 76.2 85.09) (xy 80.01 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a2365bf-e992-49be-930b-c69843ef0b22")
 	)
 	(wire
 		(pts
@@ -6703,7 +6834,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 87.63) (xy 95.25 87.63)
+			(xy 74.93 87.63) (xy 95.25 87.63)
 		)
 		(stroke
 			(width 0)
@@ -6900,6 +7031,16 @@
 			(type default)
 		)
 		(uuid "edf7a36d-5799-483e-8689-b219918831a5")
+	)
+	(wire
+		(pts
+			(xy 80.01 85.09) (xy 80.01 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef3fe7c7-5334-4230-82c6-40cee6830743")
 	)
 	(wire
 		(pts
@@ -7952,7 +8093,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "16242b00-1180-4c40-b528-f0e23588d6d7")
 		(property "Reference" "J15"
@@ -8191,7 +8332,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "23e459e7-b111-4274-ab80-96640a9a3acb")
 		(property "Reference" "J11"
@@ -8748,7 +8889,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "453eb05c-2955-4822-8d2e-ef08a5edabd3")
 		(property "Reference" "J14"
@@ -9937,7 +10078,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "7f6b84bd-d344-4a55-b246-2b36f876c448")
 		(property "Reference" "J10"
@@ -10494,7 +10635,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "957eaa6e-f8e8-4ba4-b1b7-c1a33a79079f")
 		(property "Reference" "J7"
@@ -10682,7 +10823,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_XKB_U262-16XN-4BVC11"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 			(at 264.16 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11630,7 +11771,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "b753ec5a-a304-406f-a346-5d8e750be9d7")
 		(property "Reference" "J6"
@@ -11712,7 +11853,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "ba36b05e-0bad-4195-94b5-3efe574af2e6")
 		(property "Reference" "J13"
@@ -12669,7 +12810,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "d9cb762e-2ff5-4408-b669-1a28f4980ada")
 		(property "Reference" "J16"
@@ -12744,7 +12885,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 74.93 85.09 0)
+		(at 69.85 85.09 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -12755,7 +12896,7 @@
 		(dnp no)
 		(uuid "ddb64035-3b7e-4562-860a-7d6a6bc8a116")
 		(property "Reference" "J9"
-			(at 74.93 90.678 0)
+			(at 69.85 90.678 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12765,7 +12906,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02"
-			(at 74.93 93.218 0)
+			(at 72.136 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12775,7 +12916,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 74.93 85.09 0)
+			(at 69.85 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12786,7 +12927,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 85.09 0)
+			(at 69.85 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12797,7 +12938,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 74.93 85.09 0)
+			(at 69.85 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13067,7 +13208,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "e7f53f93-cc7b-4e84-8d3b-48bb4d6cd2f4")
 		(property "Reference" "J12"
@@ -13135,6 +13276,83 @@
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f/b4285d40-8d27-45bb-beba-3414b21f837b"
 					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 76.2 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eb24a98e-d486-4735-9eca-f4cac8ee1b40")
+		(property "Reference" "#FLG01"
+			(at 76.2 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 79.248 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 76.2 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "59d03ca2-a187-4a19-9c0c-da0e4e16de7d")
+		)
+		(instances
+			(project "SummerSchool_25"
+				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f/b4285d40-8d27-45bb-beba-3414b21f837b"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
