@@ -4288,7 +4288,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29f44834-4d59-4235-a0d8-bd583bf348e7")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR090"
 			(at 170.18 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4348,7 +4348,7 @@
 		(instances
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f/c4676318-32d4-46c2-bc23-0849764b81c7"
-					(reference "#PWR089")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -4366,7 +4366,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "528f2a43-bb30-408a-82e7-a6f78039eec6")
-		(property "Reference" "C31"
+		(property "Reference" "C32"
 			(at 173.99 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4430,7 +4430,7 @@
 		(instances
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f/c4676318-32d4-46c2-bc23-0849764b81c7"
-					(reference "C31")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -4448,7 +4448,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6354681c-1c28-4fc8-9edf-935031548667")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR089"
 			(at 113.03 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -4508,7 +4508,7 @@
 		(instances
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f/c4676318-32d4-46c2-bc23-0849764b81c7"
-					(reference "#PWR088")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -4858,7 +4858,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2e24b71-5891-4af3-988a-e2c692065dc4")
-		(property "Reference" "C30"
+		(property "Reference" "C31"
 			(at 116.84 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4922,7 +4922,7 @@
 		(instances
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f/c4676318-32d4-46c2-bc23-0849764b81c7"
-					(reference "C30")
+					(reference "C31")
 					(unit 1)
 				)
 			)
