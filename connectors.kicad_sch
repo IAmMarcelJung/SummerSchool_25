@@ -5827,7 +5827,7 @@
 		(uuid "6f168aff-6765-4f35-8252-e522f379f436")
 	)
 	(junction
-		(at 267.97 67.31)
+		(at 269.24 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7b4bda12-1bc7-42e2-9a31-94751d4fc835")
@@ -5909,11 +5909,7 @@
 		(uuid "4ec20122-9e30-4dc7-a483-76f7b3d46959")
 	)
 	(no_connect
-		(at 252.73 29.21)
-		(uuid "96d99f50-7a02-4b48-892d-d59f62431618")
-	)
-	(no_connect
-		(at 252.73 59.69)
+		(at 254 59.69)
 		(uuid "be1a7235-e659-463e-b211-9dd14dda2697")
 	)
 	(no_connect
@@ -5929,7 +5925,7 @@
 		(uuid "d6105fba-a2d1-43da-ba3a-879df829eed2")
 	)
 	(no_connect
-		(at 252.73 57.15)
+		(at 254 57.15)
 		(uuid "fa7577ca-7dc0-48e3-9f10-1651433388be")
 	)
 	(wire
@@ -6004,7 +6000,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 34.29) (xy 252.73 34.29)
+			(xy 240.03 34.29) (xy 254 34.29)
 		)
 		(stroke
 			(width 0)
@@ -6051,16 +6047,6 @@
 			(type default)
 		)
 		(uuid "11e6c09d-f0a7-43a2-ae63-09eabc4e566d")
-	)
-	(wire
-		(pts
-			(xy 267.97 67.31) (xy 271.78 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "125f677e-bf42-4dcf-a4b7-b1cb78b062e7")
 	)
 	(wire
 		(pts
@@ -6194,7 +6180,7 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 67.31) (xy 275.59 67.31)
+			(xy 271.78 67.31) (xy 276.86 67.31)
 		)
 		(stroke
 			(width 0)
@@ -6294,7 +6280,17 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 49.53) (xy 251.46 49.53)
+			(xy 254 46.99) (xy 251.46 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40105070-3534-42c2-b8ca-a63de42cb3b9")
+	)
+	(wire
+		(pts
+			(xy 254 49.53) (xy 251.46 49.53)
 		)
 		(stroke
 			(width 0)
@@ -6514,6 +6510,16 @@
 	)
 	(wire
 		(pts
+			(xy 243.84 29.21) (xy 254 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77384f1d-19e9-4a27-bd98-3d1736765de2")
+	)
+	(wire
+		(pts
 			(xy 76.2 85.09) (xy 80.01 85.09)
 		)
 		(stroke
@@ -6584,7 +6590,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 36.83) (xy 252.73 36.83)
+			(xy 248.92 36.83) (xy 254 36.83)
 		)
 		(stroke
 			(width 0)
@@ -6794,7 +6800,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 67.31) (xy 267.97 67.31)
+			(xy 248.92 67.31) (xy 271.78 67.31)
 		)
 		(stroke
 			(width 0)
@@ -6894,13 +6900,13 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 41.91) (xy 252.73 41.91)
+			(xy 254 41.91) (xy 251.46 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c90362e5-3ea3-4596-a529-d371c71dcb8f")
+		(uuid "c95686fb-5218-4444-92cb-9c72cf882194")
 	)
 	(wire
 		(pts
@@ -7084,16 +7090,6 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 46.99) (xy 252.73 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3335824-4dac-434b-ae23-32acb249c6d1")
-	)
-	(wire
-		(pts
 			(xy 261.62 151.13) (xy 261.62 153.67)
 		)
 		(stroke
@@ -7114,7 +7110,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 44.45) (xy 251.46 44.45)
+			(xy 254 44.45) (xy 251.46 44.45)
 		)
 		(stroke
 			(width 0)
@@ -7451,6 +7447,16 @@
 			(justify left bottom)
 		)
 		(uuid "d600f363-23dd-4dfd-be48-2a4c4952a236")
+	)
+	(label "vbus_int"
+		(at 245.11 29.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de90a9e0-5db6-4fd1-b780-8cbeba23b51e")
 	)
 	(label "ETHERNET_N"
 		(at 24.13 124.46 0)
@@ -10791,7 +10797,7 @@
 	)
 	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
-		(at 267.97 44.45 0)
+		(at 269.24 44.45 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -10802,7 +10808,7 @@
 		(dnp no)
 		(uuid "9da8cdc6-5084-4fbb-bc67-4b6b96f23a48")
 		(property "Reference" "J19"
-			(at 252.476 21.844 0)
+			(at 253.746 21.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10813,7 +10819,7 @@
 			)
 		)
 		(property "Value" "USB_C_Receptacle_USB2.0_16P"
-			(at 252.476 24.384 0)
+			(at 253.746 24.384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10824,7 +10830,7 @@
 			)
 		)
 		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
-			(at 264.16 44.45 0)
+			(at 265.43 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10835,7 +10841,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 264.16 44.45 0)
+			(at 265.43 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10846,7 +10852,7 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
-			(at 267.97 44.45 0)
+			(at 269.24 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12118,7 +12124,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:FanPinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 45.72 127 0)
 			(hide yes)
 			(show_name no)
