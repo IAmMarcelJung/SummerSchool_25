@@ -12125,7 +12125,7 @@
 				)
 			)
 		)
-		(property "MPN" "EVQ-P2602M "
+		(property "MPN" "EVQ-P2602M"
 			(at 181.61 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -12874,7 +12874,7 @@
 				)
 			)
 		)
-		(property "MPN" "EVQ-P2H02B"
+		(property "MPN" "EVQ-P2602M"
 			(at 55.88 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -21807,7 +21807,7 @@
 				)
 			)
 		)
-		(property "MPN" "EVQ-P2602M "
+		(property "MPN" "EVQ-P2602M"
 			(at 22.86 132.08 0)
 			(hide yes)
 			(show_name no)
