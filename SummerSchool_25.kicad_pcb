@@ -1445,7 +1445,7 @@
 				)
 			)
 		)
-		(property "MPN" "W25Q32JVSSIQ"
+		(property "MPN" "W25Q32RVSSJQ"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20284,7 +20284,7 @@
 				)
 			)
 		)
-		(property "MPN" "W25Q32JVSSIQ"
+		(property "MPN" "W25Q32RVSSJQ"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)

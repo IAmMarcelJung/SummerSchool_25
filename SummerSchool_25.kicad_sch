@@ -22301,7 +22301,7 @@
 				)
 			)
 		)
-		(property "MPN" "W25Q32JVSSIQ"
+		(property "MPN" "W25Q32RVSSJQ"
 			(at 91.44 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -23200,7 +23200,7 @@
 				)
 			)
 		)
-		(property "MPN" "W25Q32JVSSIQ"
+		(property "MPN" "W25Q32RVSSJQ"
 			(at 29.21 180.34 0)
 			(hide yes)
 			(show_name no)
