@@ -3262,7 +3262,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A226MP8NUNE"
+		(property "MPN" "CL10A226MP8NRNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
